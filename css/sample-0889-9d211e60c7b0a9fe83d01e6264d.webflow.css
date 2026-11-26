@@ -3654,6 +3654,10 @@ blockquote {
   overflow: clip;
 }
 
+.vedanie-year-card[hidden] {
+  display: none;
+}
+
 .vedanie-year-card.is-hormone {
   border-color: var(--purpur);
   height: auto;
