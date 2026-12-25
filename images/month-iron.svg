@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" fill="none" stroke="#C7942B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M75 18C63 40 45 59 45 82a30 30 0 0 0 60 0c0-23-18-42-30-64Z"/>
+  <text x="75" y="97" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="500" fill="#C7942B" stroke="none">Fe</text>
+  <path d="M17 49v10m-5-5h10m111 38v10m-5-5h10M118 14v8m-4-4h8"/>
+  <circle cx="24" cy="103" r="2"/><circle cx="130" cy="55" r="2"/>
+</svg>
